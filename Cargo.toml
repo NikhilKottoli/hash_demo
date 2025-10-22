@@ -1,0 +1,10 @@
+[package]
+name = "hash_demo"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+blake2 = "0.10"
+parity-scale-codec = { version = "3.0", features = ["derive"] }
+hex = "0.4"
+
